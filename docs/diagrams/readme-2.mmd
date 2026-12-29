@@ -1,0 +1,7 @@
+flowchart TD
+    A(["Load the HTML page"]) --> B["Navigate to a section"]
+    B --> C{"External destination?"}
+    C -->|Yes| D["Follow the contact or profile link"]
+    C -->|No| E["Read the selected section"]
+    style A fill:#164e63,color:#fff,stroke:#0891b2
+    style C fill:#fef3c7,color:#78350f,stroke:#b45309

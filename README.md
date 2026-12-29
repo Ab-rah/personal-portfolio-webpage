@@ -6,6 +6,12 @@ My first personal portfolio page, hand-written in plain HTML and CSS while I was
 
 [Project guide and source map](./project.md)
 
+## Implementation notes
+
+The stylesheet and the document are the deployment unit. Check section anchors in the HTML and verify that the linked sections remain readable after the CSS changes at narrow widths.
+
+[Inspect styles.css](./styles.css)
+
 ## What's on the page
 
 - Hero section with name, "A Programmer" tagline, and decorative cloud/mountain imagery
@@ -30,24 +36,15 @@ python -m http.server 8000
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Browser["Browser"] --> Page["index.html<br/>single page"]
-    Page --> Styles["styles.css"]
-    Page --> Images["Profile / decorative images"]
-```
+![personal-portfolio-webpage — Architecture](docs/diagrams/readme-1.png)
+
+[Open full-size diagram](docs/diagrams/readme-1.png) · [Mermaid source](docs/diagrams/readme-1.mmd)
 
 ## Workflow and verification
 
-```mermaid
-flowchart TD
-    A(["Load the HTML page"]) --> B["Navigate to a section"]
-    B --> C{"External destination?"}
-    C -->|Yes| D["Follow the contact or profile link"]
-    C -->|No| E["Read the selected section"]
-    style A fill:#164e63,color:#fff,stroke:#0891b2
-    style C fill:#fef3c7,color:#78350f,stroke:#b45309
-```
+![personal-portfolio-webpage — Workflow and verification](docs/diagrams/readme-2.png)
+
+[Open full-size diagram](docs/diagrams/readme-2.png) · [Mermaid source](docs/diagrams/readme-2.mmd)
 
 **Suggested check** — Serve the folder over HTTP and check internal anchors, image paths and keyboard focus at phone width. Confirm external profile links still resolve.
 
