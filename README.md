@@ -4,6 +4,8 @@ My first personal portfolio page, hand-written in plain HTML and CSS while I was
 
 > **Status:** Archived early work (2022), kept for the record of where I started. The content describes me as an ICT undergraduate and is long out of date — it has been superseded by my current portfolio and profiles, and should not be read as my present-day experience.
 
+[Project guide and source map](./project.md)
+
 ## What's on the page
 
 - Hero section with name, "A Programmer" tagline, and decorative cloud/mountain imagery
@@ -34,6 +36,20 @@ flowchart LR
     Page --> Styles["styles.css"]
     Page --> Images["Profile / decorative images"]
 ```
+
+## Workflow and verification
+
+```mermaid
+flowchart TD
+    A(["Load the HTML page"]) --> B["Navigate to a section"]
+    B --> C{"External destination?"}
+    C -->|Yes| D["Follow the contact or profile link"]
+    C -->|No| E["Read the selected section"]
+    style A fill:#164e63,color:#fff,stroke:#0891b2
+    style C fill:#fef3c7,color:#78350f,stroke:#b45309
+```
+
+**Suggested check** — Serve the folder over HTTP and check internal anchors, image paths and keyboard focus at phone width. Confirm external profile links still resolve.
 
 ## Project structure
 
